@@ -1,0 +1,1 @@
+import os,re;print(sum(map(int,re.findall(r'took=(\d+)ms',open('/input/'+os.listdir('/input')[0]).read()))),file=open('/output/'+os.listdir('/input')[0][:-2]+'out','w'))
